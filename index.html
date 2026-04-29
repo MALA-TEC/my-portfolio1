@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>CyberDev 2026</title>
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Space+Grotesk:wght@500;700&family=Inter:wght@400&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+<!-- Tailwind Config (YOUR ORIGINAL STYLE KEPT) -->
+<script>
+tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        "primary-fixed-dim": "#00e479",
+        "secondary-container": "#14d1ff",
+        "background": "#131313",
+        "on-surface": "#e5e2e1",
+        "on-surface-variant": "#b9cbb9"
+      }
+    }
+  }
+}
+</script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="fixed top-0 w-full nav">
+  <div class="container">
+
+    <div class="logo">
+      <span class="material-symbols-outlined">terminal</span>
+      CYBER_DEV // 2026
+    </div>
+
+    <nav>
+      <a href="#home">HOME</a>
+      <a href="#projects">PROJECTS</a>
+      <a href="#skills">SKILLS</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+
+    <button class="btn">CONTACT_ME</button>
+
+  </div>
+</header>
+
+<main>
+
+<!-- ================= HERO (FROM YOUR ORIGINAL IDEA) ================= -->
+<section id="home" class="hero">
+
+  <div class="profile-box">
+    <img src="photo_2022-11-16_09-48-13.jpg" class="profile"/>
+
+    <div class="status">
+      <span class="dot"></span>
+      ONLINE
+    </div>
+  </div>
+
+  <h1>
+    Full-Stack <span>Developer</span> & Architect
+  </h1>
+
+  <p>
+    Specializing in building ultra-fast, futuristic digital systems.
+  </p>
+
+  <div class="cta">
+    <button class="primary">LET'S CONNECT</button>
+    <button class="outline">VIEW PROJECTS</button>
+  </div>
+  <!-- SOCIAL ICONS -->
+<!-- SOCIAL ICONS -->
+<div class="social-icons">
+
+  <!-- GitHub -->
+  <a href="https://github.com/MALA-TEC" target="_blank" class="icon github">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
+  </a>
+
+  <!-- LinkedIn -->
+  <a href="https://linkedin.com/in/yourusername" target="_blank" class="icon linkedin">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" />
+  </a>
+
+  <!-- WhatsApp -->
+  <a href="https://wa.me/2519XXXXXXXX" target="_blank" class="icon whatsapp">
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" />
+  </a>
+
+  <!-- LeetCode -->
+  <a href="https://leetcode.com/u/mulalaw/" target="_blank" class="icon leetcode">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" />
+  </a>
+
+</div>
+
+
+
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects" class="section">
+
+  <h2>SELECTED WORKS</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCl6k6M9JYiQGh43kQzEPnFCnzduBre4njeO-PULwHKcco82lZnc7OSsAaQjkmebDr_0iO1xsHmBr_iZXG9-7ecLwWGi-n_VOYOa0Lz-8ykIUTopPOhqAuSvyqbrTU6q3K_geUMREqcWsHQ3A8GrhhvVTb5_SwgAdNXnSrCPfpw-6NG5bnJ2KfoM17KVFvLGm3oK-j8NENTDLRAEAFko7csN-oF_nXScgBrwlCjsd07rAXDFVsDYDKWhszOBgJ4XBkeGhZEVrLcsWDI"/>
+      <h3>Neural Threat Engine</h3>
+    </div>
+
+    <div class="card">
+      <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBB1V3rQlL0YIKkJCjRG8lI89QXvXmK7ZbkODOkxUqE6eZBS7qKSqXsFomDVyXOQPXjwqiAgd7wjYq9ycg8z5QrLcU84ul73cZovTlnMKJGUKctIa-TJWDxKDpph3aLCAtTxhpU8SIVGQsyY7-pxSit1Xjysxggmo5zRpCaTQeWfOhevEznvgRUmnZPOYcOLyVXCJtFlwjmuB0i-7HP2AuRWqv9rAjl7qO7aXGZ9cRMB5yYvsx3zF-F-2J9wAtGKd7pm7w5g9Nbasu"/>
+      <h3>Global Edge Mesh</h3>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills" class="section">
+
+  <h2>SKILLS</h2>
+
+  <div class="grid">
+    <div class="card">HTML / CSS / JS</div>
+    <div class="card">Node.js / Express</div>
+    <div class="card">MongoDB / MySQL</div>
+  </div>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="section">
+
+  <h2>CONTACT</h2>
+
+  <form class="form">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Email" required>
+    <textarea placeholder="Message"></textarea>
+    <button type="submit">SEND</button>
+  </form>
+
+</section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
